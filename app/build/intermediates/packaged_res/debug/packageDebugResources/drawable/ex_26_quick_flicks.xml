@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background -->
+    <path android:pathData="M0,0 L200,0 L200,200 L0,200 Z" android:fillColor="#F5F0FF"/>
+
+    <!-- Head -->
+    <path
+        android:pathData="M88,22 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"
+        android:fillColor="#6D28D9"/>
+
+    <!-- Torso -->
+    <path
+        android:pathData="M100,34 L100,92"
+        android:strokeColor="#6D28D9" android:strokeWidth="5"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Arms -->
+    <path
+        android:pathData="M100,60 L72,85 M100,60 L128,85"
+        android:strokeColor="#6D28D9" android:strokeWidth="4"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Chair seat -->
+    <path
+        android:pathData="M55,92 L145,92"
+        android:strokeColor="#C4B5FD" android:strokeWidth="5"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Left leg -->
+    <path
+        android:pathData="M55,92 L28,92 L28,148 M15,148 L42,148"
+        android:strokeColor="#6D28D9" android:strokeWidth="4"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Right leg -->
+    <path
+        android:pathData="M145,92 L172,92 L172,148 M158,148 L185,148"
+        android:strokeColor="#6D28D9" android:strokeWidth="4"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Pelvic floor highlight -->
+    <path
+        android:pathData="M72,108 a28,13 0 1,0 56,0 a28,13 0 1,0 -56,0"
+        android:fillColor="#7C3AED" android:fillAlpha="0.28"/>
+
+    <!-- 3x rapid left arrows (quick flicks indicator) -->
+    <path
+        android:pathData="M40,103 L56,103 M51,98 L56,103 L51,108"
+        android:strokeColor="#7C3AED" android:strokeWidth="2.5"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+    <path
+        android:pathData="M43,109 L59,109 M54,104 L59,109 L54,114"
+        android:strokeColor="#7C3AED" android:strokeWidth="2.5"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+    <path
+        android:pathData="M38,115 L54,115 M49,110 L54,115 L49,120"
+        android:strokeColor="#7C3AED" android:strokeWidth="2.5"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+    <!-- 3x rapid right arrows -->
+    <path
+        android:pathData="M160,103 L144,103 M149,98 L144,103 L149,108"
+        android:strokeColor="#7C3AED" android:strokeWidth="2.5"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+    <path
+        android:pathData="M157,109 L141,109 M146,104 L141,109 L146,114"
+        android:strokeColor="#7C3AED" android:strokeWidth="2.5"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+    <path
+        android:pathData="M162,115 L146,115 M151,110 L146,115 L151,120"
+        android:strokeColor="#7C3AED" android:strokeWidth="2.5"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Up arrow -->
+    <path
+        android:pathData="M100,126 L100,145 M94,132 L100,126 L106,132"
+        android:strokeColor="#7C3AED" android:strokeWidth="3"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Lightning bolt (speed indicator) at top right -->
+    <path
+        android:pathData="M168,16 L162,28 L168,28 L162,40"
+        android:strokeColor="#7C3AED" android:strokeWidth="3"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+</vector>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background -->
+    <path android:pathData="M0,0 L200,0 L200,200 L0,200 Z" android:fillColor="#F5F0FF"/>
+
+    <!-- Head circle (filled) -->
+    <path
+        android:pathData="M88,22 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"
+        android:fillColor="#6D28D9"/>
+
+    <!-- Torso -->
+    <path
+        android:pathData="M100,34 L95,78"
+        android:strokeColor="#6D28D9" android:strokeWidth="5"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Arms extended forward -->
+    <path
+        android:pathData="M100,54 L62,48 M100,54 L138,48"
+        android:strokeColor="#6D28D9" android:strokeWidth="4"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Left upper leg (thigh) -->
+    <path
+        android:pathData="M95,78 L50,108"
+        android:strokeColor="#6D28D9" android:strokeWidth="5"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Left lower leg (shin) -->
+    <path
+        android:pathData="M50,108 L53,155"
+        android:strokeColor="#6D28D9" android:strokeWidth="4"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Left foot -->
+    <path
+        android:pathData="M40,155 L66,155"
+        android:strokeColor="#6D28D9" android:strokeWidth="4"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Right upper leg (thigh) -->
+    <path
+        android:pathData="M95,78 L148,108"
+        android:strokeColor="#6D28D9" android:strokeWidth="5"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Right lower leg (shin) -->
+    <path
+        android:pathData="M148,108 L145,155"
+        android:strokeColor="#6D28D9" android:strokeWidth="4"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Right foot -->
+    <path
+        android:pathData="M132,155 L158,155"
+        android:strokeColor="#6D28D9" android:strokeWidth="4"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Knee dots -->
+    <path
+        android:pathData="M46,108 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M144,108 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"
+        android:fillColor="#6D28D9"/>
+
+    <!-- Pulse arrows left side (up + down) -->
+    <path
+        android:pathData="M28,95 L28,78 M22,84 L28,78 L34,84"
+        android:strokeColor="#7C3AED" android:strokeWidth="3"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+    <path
+        android:pathData="M28,120 L28,137 M22,131 L28,137 L34,131"
+        android:strokeColor="#7C3AED" android:strokeWidth="3"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Pulse arrows right side (up + down) -->
+    <path
+        android:pathData="M172,95 L172,78 M166,84 L172,78 L178,84"
+        android:strokeColor="#7C3AED" android:strokeWidth="3"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+    <path
+        android:pathData="M172,120 L172,137 M166,131 L172,137 L178,131"
+        android:strokeColor="#7C3AED" android:strokeWidth="3"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+</vector>

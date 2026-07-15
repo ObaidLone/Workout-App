@@ -1,0 +1,60 @@
+com.workout.app-sqlite-2.4.0-0 C:\Users\HP\.gradle\caches\9.3.0\transforms\020b66c2dba2dd844253ac302ea9a8af\workspace\transformed\sqlite-2.4.0\res
+com.workout.app-jetified-material-release-1 C:\Users\HP\.gradle\caches\9.3.0\transforms\077089ddf7bad3f2874a6b87453a80f3\workspace\transformed\jetified-material-release\res
+com.workout.app-jetified-ui-graphics-release-2 C:\Users\HP\.gradle\caches\9.3.0\transforms\0b37f4a93367c6f4f88ce0737621a231\workspace\transformed\jetified-ui-graphics-release\res
+com.workout.app-jetified-foundation-layout-release-3 C:\Users\HP\.gradle\caches\9.3.0\transforms\16a6ad9273ccc02e06367c87acaf469f\workspace\transformed\jetified-foundation-layout-release\res
+com.workout.app-jetified-appcompat-resources-1.6.1-4 C:\Users\HP\.gradle\caches\9.3.0\transforms\196c7623f0a3a36436c05489cd0efbf7\workspace\transformed\jetified-appcompat-resources-1.6.1\res
+com.workout.app-lifecycle-livedata-core-2.7.0-5 C:\Users\HP\.gradle\caches\9.3.0\transforms\1a0d8337d52a5b793c4013849e60fdea\workspace\transformed\lifecycle-livedata-core-2.7.0\res
+com.workout.app-jetified-ui-geometry-release-6 C:\Users\HP\.gradle\caches\9.3.0\transforms\1aa7ae5b2222905309daa6a5cb22e9cc\workspace\transformed\jetified-ui-geometry-release\res
+com.workout.app-jetified-lifecycle-viewmodel-ktx-2.7.0-7 C:\Users\HP\.gradle\caches\9.3.0\transforms\1d242f881ccd7e3afc1624aeb843e649\workspace\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\res
+com.workout.app-jetified-runtime-saveable-release-8 C:\Users\HP\.gradle\caches\9.3.0\transforms\1ec3eff3610ff2882fbf77fc3604a215\workspace\transformed\jetified-runtime-saveable-release\res
+com.workout.app-room-runtime-2.6.1-9 C:\Users\HP\.gradle\caches\9.3.0\transforms\25e223f09ab4badea06f237a5785bd6d\workspace\transformed\room-runtime-2.6.1\res
+com.workout.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-10 C:\Users\HP\.gradle\caches\9.3.0\transforms\263b2be043c407bc9d1cb928c493bdc3\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.workout.app-jetified-navigation-compose-2.7.7-11 C:\Users\HP\.gradle\caches\9.3.0\transforms\282eed79fc6735a6466f41c8fe11b3a5\workspace\transformed\jetified-navigation-compose-2.7.7\res
+com.workout.app-jetified-ui-tooling-data-release-12 C:\Users\HP\.gradle\caches\9.3.0\transforms\2ad7d1adc2ea398174149f36325cc9bb\workspace\transformed\jetified-ui-tooling-data-release\res
+com.workout.app-jetified-lifecycle-runtime-compose-2.7.0-13 C:\Users\HP\.gradle\caches\9.3.0\transforms\2e5b6d18d30dd9d53edf1e6bd2e89d12\workspace\transformed\jetified-lifecycle-runtime-compose-2.7.0\res
+com.workout.app-navigation-common-ktx-2.7.7-14 C:\Users\HP\.gradle\caches\9.3.0\transforms\2eb890a77886c8aa94e43bb207d99adb\workspace\transformed\navigation-common-ktx-2.7.7\res
+com.workout.app-jetified-room-ktx-2.6.1-15 C:\Users\HP\.gradle\caches\9.3.0\transforms\347e1e0cbf6b6c2bde066ef212a20985\workspace\transformed\jetified-room-ktx-2.6.1\res
+com.workout.app-navigation-runtime-2.7.7-16 C:\Users\HP\.gradle\caches\9.3.0\transforms\41c6a55d6b39e9f43af69476cf13f2b9\workspace\transformed\navigation-runtime-2.7.7\res
+com.workout.app-jetified-runtime-release-17 C:\Users\HP\.gradle\caches\9.3.0\transforms\42b616ed3dc632a5da5875e2c07e4fb7\workspace\transformed\jetified-runtime-release\res
+com.workout.app-jetified-activity-ktx-1.8.2-18 C:\Users\HP\.gradle\caches\9.3.0\transforms\45a12f76599edb28e3dec3141a16dba5\workspace\transformed\jetified-activity-ktx-1.8.2\res
+com.workout.app-jetified-material-icons-extended-release-19 C:\Users\HP\.gradle\caches\9.3.0\transforms\585b23bfef71bba101e4470b63a727d6\workspace\transformed\jetified-material-icons-extended-release\res
+com.workout.app-jetified-ui-tooling-preview-release-20 C:\Users\HP\.gradle\caches\9.3.0\transforms\62461292323a211897d4ec3710c8dcb9\workspace\transformed\jetified-ui-tooling-preview-release\res
+com.workout.app-jetified-coil-base-2.6.0-21 C:\Users\HP\.gradle\caches\9.3.0\transforms\65697c1bb5a0b94a8da57db9a9971100\workspace\transformed\jetified-coil-base-2.6.0\res
+com.workout.app-jetified-material3-release-22 C:\Users\HP\.gradle\caches\9.3.0\transforms\695ffc4f2251bec421d07da4c982de1f\workspace\transformed\jetified-material3-release\res
+com.workout.app-navigation-runtime-ktx-2.7.7-23 C:\Users\HP\.gradle\caches\9.3.0\transforms\719ae6dd83808b1627746e5a7a7133e4\workspace\transformed\navigation-runtime-ktx-2.7.7\res
+com.workout.app-jetified-core-ktx-1.12.0-24 C:\Users\HP\.gradle\caches\9.3.0\transforms\7340544f27485626a74bf80e14bfe62e\workspace\transformed\jetified-core-ktx-1.12.0\res
+com.workout.app-jetified-lifecycle-runtime-ktx-2.7.0-25 C:\Users\HP\.gradle\caches\9.3.0\transforms\7485fc1371d4126157940e71e724e17e\workspace\transformed\jetified-lifecycle-runtime-ktx-2.7.0\res
+com.workout.app-jetified-ui-util-release-26 C:\Users\HP\.gradle\caches\9.3.0\transforms\7563a2d70b4f8d6f7ab4a07830a6da94\workspace\transformed\jetified-ui-util-release\res
+com.workout.app-jetified-ui-text-release-27 C:\Users\HP\.gradle\caches\9.3.0\transforms\75d0d5ea3036d1cd00bd811271f39e6a\workspace\transformed\jetified-ui-text-release\res
+com.workout.app-jetified-animation-core-release-28 C:\Users\HP\.gradle\caches\9.3.0\transforms\79639833f47969bba1650b0127ac4992\workspace\transformed\jetified-animation-core-release\res
+com.workout.app-jetified-foundation-release-29 C:\Users\HP\.gradle\caches\9.3.0\transforms\79abf95ef5bd240a5f3030836d12c3fb\workspace\transformed\jetified-foundation-release\res
+com.workout.app-jetified-savedstate-ktx-1.2.1-30 C:\Users\HP\.gradle\caches\9.3.0\transforms\7e3549a09c929e6e6f4daa68423a228d\workspace\transformed\jetified-savedstate-ktx-1.2.1\res
+com.workout.app-jetified-activity-compose-1.8.2-31 C:\Users\HP\.gradle\caches\9.3.0\transforms\823cee5848d352b562ee90d62f1b0a6a\workspace\transformed\jetified-activity-compose-1.8.2\res
+com.workout.app-jetified-savedstate-1.2.1-32 C:\Users\HP\.gradle\caches\9.3.0\transforms\8441823afa5a753ab3234359423171ad\workspace\transformed\jetified-savedstate-1.2.1\res
+com.workout.app-jetified-annotation-experimental-1.4.0-33 C:\Users\HP\.gradle\caches\9.3.0\transforms\866f5edf51e96cf2a43983cbbf1cabed\workspace\transformed\jetified-annotation-experimental-1.4.0\res
+com.workout.app-core-1.12.0-34 C:\Users\HP\.gradle\caches\9.3.0\transforms\8e5823e4bc218743c651e24d4f8f7bec\workspace\transformed\core-1.12.0\res
+com.workout.app-jetified-activity-1.8.2-35 C:\Users\HP\.gradle\caches\9.3.0\transforms\95934931fe0381c173c875ccd6d55c81\workspace\transformed\jetified-activity-1.8.2\res
+com.workout.app-jetified-customview-poolingcontainer-1.0.0-36 C:\Users\HP\.gradle\caches\9.3.0\transforms\9ba65ebb98311bd535c94ed79a1acd37\workspace\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.workout.app-core-runtime-2.2.0-37 C:\Users\HP\.gradle\caches\9.3.0\transforms\9ba81639b8917baf834d2787d2786c60\workspace\transformed\core-runtime-2.2.0\res
+com.workout.app-jetified-animation-release-38 C:\Users\HP\.gradle\caches\9.3.0\transforms\a15a1cd489e6a2433c482d8399010a54\workspace\transformed\jetified-animation-release\res
+com.workout.app-jetified-lifecycle-viewmodel-compose-2.7.0-39 C:\Users\HP\.gradle\caches\9.3.0\transforms\af31ff598d2ce9d85664e874f52e8e5a\workspace\transformed\jetified-lifecycle-viewmodel-compose-2.7.0\res
+com.workout.app-jetified-emoji2-1.3.0-40 C:\Users\HP\.gradle\caches\9.3.0\transforms\b10a873719e9330c26e5c5c1df0ca36e\workspace\transformed\jetified-emoji2-1.3.0\res
+com.workout.app-jetified-ui-unit-release-41 C:\Users\HP\.gradle\caches\9.3.0\transforms\bca8592e2ee6a342135c385c2a5ffc9d\workspace\transformed\jetified-ui-unit-release\res
+com.workout.app-jetified-lifecycle-process-2.7.0-42 C:\Users\HP\.gradle\caches\9.3.0\transforms\be358cf2fcd7365e5d7ba5b1779d83c5\workspace\transformed\jetified-lifecycle-process-2.7.0\res
+com.workout.app-jetified-ui-tooling-release-43 C:\Users\HP\.gradle\caches\9.3.0\transforms\c1be63e28835cff2de92b43e1f2ee199\workspace\transformed\jetified-ui-tooling-release\res
+com.workout.app-lifecycle-runtime-2.7.0-44 C:\Users\HP\.gradle\caches\9.3.0\transforms\c73f953d6b0456cbf5c32551ab2d2df8\workspace\transformed\lifecycle-runtime-2.7.0\res
+com.workout.app-jetified-ui-release-45 C:\Users\HP\.gradle\caches\9.3.0\transforms\cb8a229c11aefcc58c1e71a02447da6d\workspace\transformed\jetified-ui-release\res
+com.workout.app-jetified-profileinstaller-1.3.1-46 C:\Users\HP\.gradle\caches\9.3.0\transforms\cd91ecde2da7bece2af1d62f015dafae\workspace\transformed\jetified-profileinstaller-1.3.1\res
+com.workout.app-sqlite-framework-2.4.0-47 C:\Users\HP\.gradle\caches\9.3.0\transforms\d70821ece283c56e28174f2233861944\workspace\transformed\sqlite-framework-2.4.0\res
+com.workout.app-lifecycle-viewmodel-2.7.0-48 C:\Users\HP\.gradle\caches\9.3.0\transforms\d72e584a377bf3bba273665c58283538\workspace\transformed\lifecycle-viewmodel-2.7.0\res
+com.workout.app-jetified-material-ripple-release-49 C:\Users\HP\.gradle\caches\9.3.0\transforms\e23e49413e47a4f5ec72e62610dbbe39\workspace\transformed\jetified-material-ripple-release\res
+com.workout.app-navigation-common-2.7.7-50 C:\Users\HP\.gradle\caches\9.3.0\transforms\f42525e2a8a8ed17045a3926967ee0c2\workspace\transformed\navigation-common-2.7.7\res
+com.workout.app-jetified-startup-runtime-1.1.1-51 C:\Users\HP\.gradle\caches\9.3.0\transforms\f465cc00700ec5c5c2ae0602685067b5\workspace\transformed\jetified-startup-runtime-1.1.1\res
+com.workout.app-jetified-material-icons-core-release-52 C:\Users\HP\.gradle\caches\9.3.0\transforms\f495d61cba3a08ea0d11c3c1480cbade\workspace\transformed\jetified-material-icons-core-release\res
+com.workout.app-pngs-53 C:\Users\HP\Desktop\Workout App\app\build\generated\res\pngs\debug
+com.workout.app-resValues-54 C:\Users\HP\Desktop\Workout App\app\build\generated\res\resValues\debug
+com.workout.app-packageDebugResources-55 C:\Users\HP\Desktop\Workout App\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.workout.app-packageDebugResources-56 C:\Users\HP\Desktop\Workout App\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.workout.app-debug-57 C:\Users\HP\Desktop\Workout App\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.workout.app-debug-58 C:\Users\HP\Desktop\Workout App\app\src\debug\res
+com.workout.app-main-59 C:\Users\HP\Desktop\Workout App\app\src\main\res

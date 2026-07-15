@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background -->
+    <path android:pathData="M0,0 L200,0 L200,200 L0,200 Z" android:fillColor="#F5F0FF"/>
+
+    <!-- Head -->
+    <path
+        android:pathData="M88,22 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"
+        android:fillColor="#6D28D9"/>
+
+    <!-- Torso -->
+    <path
+        android:pathData="M100,34 L100,92"
+        android:strokeColor="#6D28D9" android:strokeWidth="5"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Arms resting on thighs -->
+    <path
+        android:pathData="M100,60 L72,85 M100,60 L128,85"
+        android:strokeColor="#6D28D9" android:strokeWidth="4"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Chair seat (gray) -->
+    <path
+        android:pathData="M55,92 L145,92"
+        android:strokeColor="#C4B5FD" android:strokeWidth="5"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Left leg: thigh + shin + foot -->
+    <path
+        android:pathData="M55,92 L28,92 L28,148 M15,148 L42,148"
+        android:strokeColor="#6D28D9" android:strokeWidth="4"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Right leg: thigh + shin + foot -->
+    <path
+        android:pathData="M145,92 L172,92 L172,148 M158,148 L185,148"
+        android:strokeColor="#6D28D9" android:strokeWidth="4"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+
+    <!-- Pelvic floor highlight (oval, semi-transparent) -->
+    <path
+        android:pathData="M72,108 a28,13 0 1,0 56,0 a28,13 0 1,0 -56,0"
+        android:fillColor="#7C3AED" android:fillAlpha="0.28"/>
+
+    <!-- Left squeeze arrow → toward pelvic area -->
+    <path
+        android:pathData="M45,108 L67,108 M61,102 L67,108 L61,114"
+        android:strokeColor="#7C3AED" android:strokeWidth="3"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Right squeeze arrow ← toward pelvic area -->
+    <path
+        android:pathData="M155,108 L133,108 M139,102 L133,108 L139,114"
+        android:strokeColor="#7C3AED" android:strokeWidth="3"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Up arrow: lift indicator -->
+    <path
+        android:pathData="M100,126 L100,145 M94,132 L100,126 L106,132"
+        android:strokeColor="#7C3AED" android:strokeWidth="3"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+</vector>
