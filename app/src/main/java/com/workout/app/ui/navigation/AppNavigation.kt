@@ -6,6 +6,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.workout.app.data.model.DAILY_WORKOUT_EXERCISE_IDS
 import com.workout.app.ui.home.HomeScreen
 import com.workout.app.ui.workout.ExerciseDetailScreen
 
@@ -26,9 +27,19 @@ fun AppNavigation() {
             arguments = listOf(navArgument("id") { type = NavType.IntType })
         ) { backStack ->
             val exerciseId = backStack.arguments?.getInt("id") ?: return@composable
+            val currentIndex = DAILY_WORKOUT_EXERCISE_IDS.indexOf(exerciseId)
+            val nextId = DAILY_WORKOUT_EXERCISE_IDS.getOrNull(currentIndex + 1)
+
             ExerciseDetailScreen(
                 exerciseId = exerciseId,
-                onBack = { navController.popBackStack() }
+                onBack = { navController.popBackStack() },
+                onNext = nextId?.let { id ->
+                    {
+                        navController.navigate("exercise/$id") {
+                            popUpTo("exercise/$exerciseId") { inclusive = true }
+                        }
+                    }
+                }
             )
         }
     }

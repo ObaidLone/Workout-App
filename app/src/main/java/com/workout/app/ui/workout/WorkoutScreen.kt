@@ -32,14 +32,17 @@ import com.workout.app.ui.theme.*
 @Composable
 fun ExerciseDetailScreen(
     exerciseId: Int,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    onNext: (() -> Unit)? = null
 ) {
     val app = LocalContext.current.applicationContext as android.app.Application
     val vm: WorkoutViewModel = viewModel(factory = WorkoutViewModel.factory(app, exerciseId))
     val state by vm.uiState.collectAsStateWithLifecycle()
 
     LaunchedEffect(state.isFinished) {
-        if (state.isFinished) onBack()
+        if (state.isFinished) {
+            onNext?.invoke() ?: onBack()
+        }
     }
 
     Scaffold(
@@ -70,6 +73,7 @@ fun ExerciseDetailScreen(
                 exerciseId = exerciseId,
                 onStart = vm::onStart,
                 onBack = onBack,
+                onNext = onNext,
                 modifier = Modifier.padding(padding)
             )
         } else {
@@ -89,6 +93,7 @@ private fun IdleContent(
     exerciseId: Int,
     onStart: () -> Unit,
     onBack: () -> Unit,
+    onNext: (() -> Unit)? = null,
     modifier: Modifier = Modifier
 ) {
     val exercise = state.exercise
@@ -207,27 +212,46 @@ private fun IdleContent(
 
         Spacer(Modifier.weight(1f))
 
-        // Action buttons
+        // Start button (full width)
+        Button(
+            onClick = onStart,
+            modifier = Modifier.fillMaxWidth().height(52.dp),
+            shape = RoundedCornerShape(14.dp),
+            enabled = exercise != null
+        ) {
+            Icon(Icons.Default.PlayArrow, null, modifier = Modifier.size(18.dp))
+            Spacer(Modifier.width(6.dp))
+            Text("Start Exercise", style = MaterialTheme.typography.titleMedium)
+        }
+
+        Spacer(Modifier.height(10.dp))
+
+        // Back / Next row
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             OutlinedButton(
                 onClick = onBack,
-                modifier = Modifier.weight(1f).height(52.dp),
+                modifier = Modifier.weight(1f).height(48.dp),
                 shape = RoundedCornerShape(14.dp)
             ) {
                 Text("Back")
             }
-            Button(
-                onClick = onStart,
-                modifier = Modifier.weight(2f).height(52.dp),
-                shape = RoundedCornerShape(14.dp),
-                enabled = exercise != null
-            ) {
-                Icon(Icons.Default.PlayArrow, null, modifier = Modifier.size(18.dp))
-                Spacer(Modifier.width(6.dp))
-                Text("Start Exercise", style = MaterialTheme.typography.titleMedium)
+            if (onNext != null) {
+                Button(
+                    onClick = onNext,
+                    modifier = Modifier.weight(1f).height(48.dp),
+                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = MaterialTheme.colorScheme.secondaryContainer,
+                        contentColor = MaterialTheme.colorScheme.onSecondaryContainer
+                    )
+                ) {
+                    Text("Next")
+                    Spacer(Modifier.width(4.dp))
+                    Icon(Icons.Default.KeyboardArrowRight, null, modifier = Modifier.size(18.dp))
+                }
             }
         }
     }

@@ -45,6 +45,7 @@ class WorkoutViewModel(
     private val db     = AppDatabase.getInstance(application)
     private val exRepo = ExerciseRepository(db.exerciseDao())
     private val wkRepo = WorkoutRepository(db.workoutDao())
+    private val sound  = SoundManager()
 
     private val _state = MutableStateFlow(WorkoutUiState())
     val uiState: StateFlow<WorkoutUiState> = _state.asStateFlow()
@@ -79,7 +80,7 @@ class WorkoutViewModel(
         }
     }
 
-    fun onStop() { finish() }
+    fun onStop() { sound.playStop(); finish() }
 
     private fun beginExercise() {
         val ex = _state.value.exercise ?: return
@@ -104,6 +105,9 @@ class WorkoutViewModel(
                         phaseSecondsRemaining = remaining,
                         phaseProgress = if (totalSecs > 0) remaining.toFloat() / totalSecs else 0f
                     )
+                }
+                if (_state.value.phase == WorkoutPhase.PREPARE && remaining in 1..3) {
+                    sound.playCountdownTick()
                 }
                 if (remaining <= 0) break
                 delay(1000L)
@@ -155,6 +159,7 @@ class WorkoutViewModel(
             _state.update { it.copy(currentSet = nextSet, currentRep = 1) }
             enterPhase(WorkoutPhase.REST, ex.restBetweenSetsSeconds)
         } else {
+            sound.playFinish()
             finish()
         }
     }
@@ -186,6 +191,12 @@ class WorkoutViewModel(
     }
 
     private fun enterPhase(phase: WorkoutPhase, secs: Int) {
+        when (phase) {
+            WorkoutPhase.SQUEEZE -> sound.playGo()
+            WorkoutPhase.RELAX   -> sound.playRelax()
+            WorkoutPhase.REST    -> sound.playRest()
+            else                 -> Unit
+        }
         _state.update { it.copy(phase = phase, phaseSecondsRemaining = secs, phaseProgress = 1f) }
         runTimer(secs)
     }
@@ -237,6 +248,7 @@ class WorkoutViewModel(
         super.onCleared()
         phaseJob?.cancel()
         clockJob?.cancel()
+        sound.release()
     }
 
     companion object {

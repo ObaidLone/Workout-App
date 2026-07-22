@@ -3,12 +3,14 @@ package com.workout.app.data.model
 import kotlin.math.ceil
 
 val DAILY_WORKOUT_EXERCISE_IDS = listOf(
-    1, 2, 3,        // push-ups
-    4, 6, 7, 8,     // back & posture
-    5, 9, 14, 16,   // core
-    10, 11, 12, 13, 15,  // abs
-    17, 18, 19, 20, 21, 22, 23, 24, 29, 31, 33,  // glutes & lower body
-    25, 26, 27, 30, 32  // kegel
+    8, 33, 29,           // warm-up & mobility
+    1, 2, 3,             // push-ups
+    6, 4, 7,             // back
+    9, 5, 16, 14,        // core
+    10, 11, 13, 12, 15,  // abs
+    18, 17, 19, 21, 31,  // glutes
+    22, 20, 24, 23,      // lower body
+    25, 26, 27, 30, 32   // pelvic floor
 )
 
 private const val SECONDS_PER_REP_ESTIMATE = 3
