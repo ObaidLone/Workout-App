@@ -2,6 +2,14 @@ package com.workout.app.ui.workout
 
 import com.workout.app.R
 
+// How to add or replace an exercise picture:
+//  1. Supported formats: .jpg, .png, .webp, .gif (animated GIF/WebP play). Video (.mp4) is not supported.
+//  2. Name it ex_<id>_<name> using only lowercase letters, digits and "_" (e.g. ex_25_basic_kegel.gif)
+//     and copy it into app/src/main/res/drawable/.
+//  3. Replacing: delete the old file with the same name first (e.g. ex_25_basic_kegel.xml), because two
+//     files with the same name and different extensions fail the build. Nothing below needs to change.
+//  4. New exercise: add a line "<id> -> R.drawable.<file name without extension>" below.
+// Still simple placeholder drawings (.xml): 24 Squat Hold with Pulses, 25 Basic Kegel, 26 Quick Flicks, 27 Long Holds.
 object ExerciseMedia {
     fun drawableRes(exerciseId: Int): Int? = when (exerciseId) {
         1  -> R.drawable.ex_01_standard_push_up
@@ -36,6 +44,17 @@ object ExerciseMedia {
         31 -> R.drawable.ex_31_diamond_raise
         32 -> R.drawable.ex_32_plank_kegel
         33 -> R.drawable.ex_33_sit_butterfly
+        34 -> R.drawable.ex_34_cat_cow
+        35 -> R.drawable.ex_35_childs_pose
+        36 -> R.drawable.ex_36_cobra_stretch
+        37 -> R.drawable.ex_37_knee_to_chest
+        38 -> R.drawable.ex_38_supine_spinal_twist
+        39 -> R.drawable.ex_39_thread_the_needle
+        40 -> R.drawable.ex_40_camel_pose
+        41 -> R.drawable.ex_41_plow_pose
+        42 -> R.drawable.ex_42_shoulder_stand
+        43 -> R.drawable.ex_43_wide_leg_forward_bend
+        44 -> R.drawable.ex_44_reclined_hero_pose
         else -> null
     }
 }

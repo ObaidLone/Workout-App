@@ -143,7 +143,8 @@ class WorkoutViewModel(
         repsCompleted++
         saveSet(ex, s, 1)
         val nextRep = s.currentRep + 1
-        if (nextRep <= s.totalReps) {
+        // A TIMED set is a single hold, not totalReps repetitions of it.
+        if (ex.exerciseType != "TIMED" && nextRep <= s.totalReps) {
             _state.update { it.copy(currentRep = nextRep) }
             enterPhase(WorkoutPhase.SQUEEZE, squeezeSeconds(ex))
         } else {

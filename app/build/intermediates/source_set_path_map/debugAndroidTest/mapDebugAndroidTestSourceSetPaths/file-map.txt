@@ -1,4 +1,4 @@
-com.workout.app.test.app-androidTest-0 C:\Users\HP\Desktop\Workout App\app\build\generated\res\resValues\androidTest\debug
-com.workout.app.test.app-mergeDebugAndroidTestResources-1 C:\Users\HP\Desktop\Workout App\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
-com.workout.app.test.app-mergeDebugAndroidTestResources-2 C:\Users\HP\Desktop\Workout App\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
-com.workout.app.test.app-debugAndroidTest-3 C:\Users\HP\Desktop\Workout App\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+com.workout.app.test.app-androidTest-0 C:\Users\HP\Desktop\workout\app\build\generated\res\resValues\androidTest\debug
+com.workout.app.test.app-mergeDebugAndroidTestResources-1 C:\Users\HP\Desktop\workout\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.workout.app.test.app-mergeDebugAndroidTestResources-2 C:\Users\HP\Desktop\workout\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.workout.app.test.app-debugAndroidTest-3 C:\Users\HP\Desktop\workout\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

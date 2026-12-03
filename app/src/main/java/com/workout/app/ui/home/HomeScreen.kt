@@ -1,28 +1,31 @@
 package com.workout.app.ui.home
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.KeyboardArrowRight
+import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.workout.app.data.model.Exercise
 import com.workout.app.ui.theme.WorkoutPurple
 import java.text.SimpleDateFormat
 import java.util.*
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun HomeScreen(onExerciseClick: (Int) -> Unit) {
+fun HomeScreen(onSectionClick: (String) -> Unit) {
     val vm: HomeViewModel = viewModel()
     val state by vm.uiState.collectAsStateWithLifecycle()
 
@@ -66,17 +69,16 @@ fun HomeScreen(onExerciseClick: (Int) -> Unit) {
             ) {
                 item {
                     Text(
-                        "${state.exercises.size} exercises",
+                        "${state.sections.size} sections · ${state.sections.sumOf { it.exerciseCount }} exercises",
                         style = MaterialTheme.typography.labelMedium,
                         color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.45f),
                         modifier = Modifier.padding(bottom = 4.dp)
                     )
                 }
-                itemsIndexed(state.exercises, key = { _, ex -> ex.id }) { index, exercise ->
-                    ExerciseListRow(
-                        number = index + 1,
-                        exercise = exercise,
-                        onClick = { onExerciseClick(exercise.id) }
+                items(state.sections, key = { it.section.key }) { summary ->
+                    SectionCard(
+                        summary = summary,
+                        onClick = { onSectionClick(summary.section.key) }
                     )
                 }
                 item { Spacer(Modifier.height(16.dp)) }
@@ -86,34 +88,37 @@ fun HomeScreen(onExerciseClick: (Int) -> Unit) {
 }
 
 @Composable
-private fun ExerciseListRow(number: Int, exercise: Exercise, onClick: () -> Unit) {
+private fun SectionCard(summary: SectionSummary, onClick: () -> Unit) {
     Card(
         modifier = Modifier
             .fillMaxWidth()
             .clickable(onClick = onClick),
-        shape = RoundedCornerShape(12.dp),
+        shape = RoundedCornerShape(14.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
         elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)
     ) {
         Row(
-            modifier = Modifier.padding(horizontal = 16.dp, vertical = 14.dp),
+            modifier = Modifier.padding(horizontal = 16.dp, vertical = 16.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Text(
-                "$number",
-                style = MaterialTheme.typography.labelLarge,
-                color = WorkoutPurple,
-                fontWeight = FontWeight.Bold,
-                modifier = Modifier.width(28.dp)
-            )
+            Box(
+                modifier = Modifier
+                    .size(44.dp)
+                    .clip(CircleShape)
+                    .background(WorkoutPurple.copy(alpha = 0.1f)),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(sectionIcon(summary.section.key), null, tint = WorkoutPurple)
+            }
+            Spacer(Modifier.width(14.dp))
             Column(Modifier.weight(1f)) {
                 Text(
-                    exercise.name,
-                    style = MaterialTheme.typography.bodyLarge,
+                    summary.section.title,
+                    style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.SemiBold
                 )
                 Text(
-                    exercise.targetMuscles,
+                    "${summary.exerciseCount} exercises · ~${summary.estimatedMinutes} min",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.5f)
                 )
@@ -125,6 +130,19 @@ private fun ExerciseListRow(number: Int, exercise: Exercise, onClick: () -> Unit
             )
         }
     }
+}
+
+private fun sectionIcon(key: String): ImageVector = when (key) {
+    "warm_up"      -> Icons.Default.DirectionsWalk
+    "push_ups"     -> Icons.Default.FitnessCenter
+    "back"         -> Icons.Default.AccessibilityNew
+    "back_stretch" -> Icons.Default.SelfImprovement
+    "core"         -> Icons.Default.Whatshot
+    "abs"          -> Icons.Default.LocalFireDepartment
+    "glutes"       -> Icons.Default.SportsGymnastics
+    "lower_body"   -> Icons.Default.DirectionsRun
+    "pelvic_floor" -> Icons.Default.Spa
+    else           -> Icons.Default.FitnessCenter
 }
 
 fun Int.toTimeString(): String {

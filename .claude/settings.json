@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(JAVA_HOME=\"/c/Program Files/Android/Android Studio/jbr\" ./gradlew assembleDebug --quiet)"
+      "Bash(JAVA_HOME=\"/c/Program Files/Android/Android Studio/jbr\" ./gradlew assembleDebug --quiet)",
+      "PowerShell(.\\\\gradlew.bat :app:compileDebugKotlin --console=plain -q 2>&1 | Select-Object -Last 25; \"EXIT: $LASTEXITCODE\")"
     ]
   }
 }

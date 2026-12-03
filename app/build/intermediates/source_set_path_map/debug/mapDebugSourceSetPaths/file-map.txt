@@ -51,10 +51,10 @@ com.workout.app-jetified-material-ripple-release-49 C:\Users\HP\.gradle\caches\9
 com.workout.app-navigation-common-2.7.7-50 C:\Users\HP\.gradle\caches\9.3.0\transforms\f42525e2a8a8ed17045a3926967ee0c2\workspace\transformed\navigation-common-2.7.7\res
 com.workout.app-jetified-startup-runtime-1.1.1-51 C:\Users\HP\.gradle\caches\9.3.0\transforms\f465cc00700ec5c5c2ae0602685067b5\workspace\transformed\jetified-startup-runtime-1.1.1\res
 com.workout.app-jetified-material-icons-core-release-52 C:\Users\HP\.gradle\caches\9.3.0\transforms\f495d61cba3a08ea0d11c3c1480cbade\workspace\transformed\jetified-material-icons-core-release\res
-com.workout.app-pngs-53 C:\Users\HP\Desktop\Workout App\app\build\generated\res\pngs\debug
-com.workout.app-resValues-54 C:\Users\HP\Desktop\Workout App\app\build\generated\res\resValues\debug
-com.workout.app-packageDebugResources-55 C:\Users\HP\Desktop\Workout App\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.workout.app-packageDebugResources-56 C:\Users\HP\Desktop\Workout App\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.workout.app-debug-57 C:\Users\HP\Desktop\Workout App\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.workout.app-debug-58 C:\Users\HP\Desktop\Workout App\app\src\debug\res
-com.workout.app-main-59 C:\Users\HP\Desktop\Workout App\app\src\main\res
+com.workout.app-pngs-53 C:\Users\HP\Desktop\workout\app\build\generated\res\pngs\debug
+com.workout.app-resValues-54 C:\Users\HP\Desktop\workout\app\build\generated\res\resValues\debug
+com.workout.app-packageDebugResources-55 C:\Users\HP\Desktop\workout\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.workout.app-packageDebugResources-56 C:\Users\HP\Desktop\workout\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.workout.app-debug-57 C:\Users\HP\Desktop\workout\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.workout.app-debug-58 C:\Users\HP\Desktop\workout\app\src\debug\res
+com.workout.app-main-59 C:\Users\HP\Desktop\workout\app\src\main\res

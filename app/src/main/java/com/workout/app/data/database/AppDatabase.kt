@@ -34,11 +34,7 @@ abstract class AppDatabase : RoomDatabase() {
                 .addCallback(object : Callback() {
                     override fun onOpen(db: SupportSQLiteDatabase) {
                         super.onOpen(db)
-                        val isEmpty = db.query("SELECT COUNT(*) FROM exercises").use {
-                            it.moveToFirst() && it.getInt(0) == 0
-                        }
-                        if (!isEmpty) return
-
+                        // Upsert on every open so new and edited exercises reach existing installs (the table holds no user data).
                         seedExercises().forEach { exercise ->
                             val values = ContentValues().apply {
                                 put("id", exercise.id)
@@ -55,7 +51,7 @@ abstract class AppDatabase : RoomDatabase() {
                                 put("restBetweenSetsSeconds", exercise.restBetweenSetsSeconds)
                                 put("tips", exercise.tips)
                             }
-                            db.insert("exercises", SQLiteDatabase.CONFLICT_IGNORE, values)
+                            db.insert("exercises", SQLiteDatabase.CONFLICT_REPLACE, values)
                         }
                     }
                 }).build()
@@ -485,6 +481,141 @@ abstract class AppDatabase : RoomDatabase() {
                 releaseSeconds = 3,
                 restBetweenSetsSeconds = 60,
                 tips = "Squeeze your pelvic floor at the top of each thrust. Keep your core braced throughout the movement."
+            ),
+
+            // ── BACK STRETCHES ────────────────────────────────────────
+
+            Exercise(
+                id = 34,
+                name = "Cat-Cow",
+                category = "back_stretch",
+                description = "Start on all fours with wrists under shoulders and knees under hips. Inhale as you drop your belly and lift your chest and tailbone (cow), then exhale as you round your spine toward the ceiling and tuck your chin (cat). Flow slowly between the two.",
+                targetMuscles = "Spine, Lower Back, Upper Back, Neck",
+                exerciseType = "TIMED",
+                defaultSets = 2,
+                defaultDurationSeconds = 45,
+                restBetweenSetsSeconds = 15,
+                tips = "Move with your breath — one full breath per cat-cow cycle. Let the movement start from your pelvis and ripple up the spine."
+            ),
+            Exercise(
+                id = 35,
+                name = "Child's Pose",
+                category = "back_stretch",
+                description = "Kneel with big toes touching and knees apart. Sit your hips back toward your heels and walk your hands forward, lowering your chest toward the floor. Rest your forehead down and breathe into your back.",
+                targetMuscles = "Lower Back, Lats, Hips",
+                exerciseType = "TIMED",
+                defaultSets = 2,
+                defaultDurationSeconds = 45,
+                restBetweenSetsSeconds = 15,
+                tips = "Reach your fingertips forward while sinking your hips back to lengthen the whole spine. Breathe deeply into your lower ribs."
+            ),
+            Exercise(
+                id = 36,
+                name = "Cobra Stretch",
+                category = "back_stretch",
+                description = "Lie face down with hands under your shoulders. Press through your palms to gently lift your chest off the floor, keeping your hips grounded and elbows slightly bent. Hold and breathe.",
+                targetMuscles = "Lower Back, Abs, Chest",
+                exerciseType = "TIMED",
+                defaultSets = 2,
+                defaultDurationSeconds = 30,
+                restBetweenSetsSeconds = 15,
+                tips = "Only rise as high as is comfortable — no pinching in the lower back. Keep your shoulders down away from your ears."
+            ),
+            Exercise(
+                id = 37,
+                name = "Knee-to-Chest Stretch",
+                category = "back_stretch",
+                description = "Lie on your back with legs extended. Draw one knee into your chest, clasping your hands around your shin, while the other leg stays straight on the floor. Hold and breathe. Do the first set on the left, the second on the right.",
+                targetMuscles = "Lower Back, Glutes",
+                exerciseType = "TIMED",
+                defaultSets = 2,
+                defaultDurationSeconds = 30,
+                restBetweenSetsSeconds = 15,
+                tips = "Keep your head and shoulders relaxed on the floor and the straight leg pressing gently down. Pull the knee in a little deeper with each exhale."
+            ),
+            Exercise(
+                id = 38,
+                name = "Supine Spinal Twist",
+                category = "back_stretch",
+                description = "Lie on your back with arms out in a T. Bend one knee and let it fall across your body toward the floor while turning your head the opposite way. Do the first set on the left, the second on the right.",
+                targetMuscles = "Lower Back, Obliques, Glutes",
+                exerciseType = "TIMED",
+                defaultSets = 2,
+                defaultDurationSeconds = 30,
+                restBetweenSetsSeconds = 10,
+                tips = "Keep both shoulders on the floor — it's fine if the knee doesn't reach the ground. Relax deeper with every exhale."
+            ),
+            Exercise(
+                id = 39,
+                name = "Thread the Needle",
+                category = "back_stretch",
+                description = "Start on all fours. Slide one arm under your body along the floor, palm up, lowering that shoulder and the side of your head to the mat. Hold, then return. Do the first set on the left, the second on the right.",
+                targetMuscles = "Upper Back, Shoulders, Neck",
+                exerciseType = "TIMED",
+                defaultSets = 2,
+                defaultDurationSeconds = 30,
+                restBetweenSetsSeconds = 10,
+                tips = "Keep your hips stacked over your knees so the twist comes from your upper back. Press the top hand into the floor to deepen it."
+            ),
+            Exercise(
+                id = 40,
+                name = "Camel Pose",
+                category = "back_stretch",
+                description = "Kneel with knees hip-width apart and hands on your lower back. Push your hips forward and lift your chest as you arch back, reaching your hands to your heels if you can. Hold, then come up slowly, chest first.",
+                targetMuscles = "Spine, Chest, Hip Flexors, Abs",
+                exerciseType = "TIMED",
+                defaultSets = 2,
+                defaultDurationSeconds = 20,
+                restBetweenSetsSeconds = 20,
+                tips = "Keep your hips stacked over your knees. If your heels are out of reach, keep your hands on your lower back. Skip it if you have lower back pain."
+            ),
+            Exercise(
+                id = 41,
+                name = "Plow Pose",
+                category = "back_stretch",
+                description = "Lie on your back with arms by your sides. Lift your legs and hips overhead and lower your toes to the floor behind your head, supporting your back with your hands if needed. Hold, then roll down slowly one vertebra at a time.",
+                targetMuscles = "Spine, Hamstrings, Shoulders, Neck",
+                exerciseType = "TIMED",
+                defaultSets = 2,
+                defaultDurationSeconds = 20,
+                restBetweenSetsSeconds = 20,
+                tips = "Never turn your head while in the pose. If your toes don't reach the floor, keep your hands on your back. Skip it if you have neck problems."
+            ),
+            Exercise(
+                id = 42,
+                name = "Shoulder Stand",
+                category = "back_stretch",
+                description = "Lie on your back with a folded blanket under your shoulders. Lift your legs and hips toward the ceiling and support your back with your hands, elbows on the floor, until your body is a straight vertical line. Hold, then lower slowly.",
+                targetMuscles = "Shoulders, Upper Back, Core, Neck",
+                exerciseType = "TIMED",
+                defaultSets = 2,
+                defaultDurationSeconds = 30,
+                restBetweenSetsSeconds = 20,
+                tips = "Weight goes on your shoulders, not your neck — the blanket helps. Never turn your head. Skip it if you have neck problems or high blood pressure."
+            ),
+            Exercise(
+                id = 43,
+                name = "Wide-Legged Forward Bend",
+                category = "back_stretch",
+                description = "Stand with feet wide apart and parallel. Hinge forward from your hips with a long spine and place your hands on the floor, walking them back between your feet as you lower the crown of your head toward the mat. Hold and breathe.",
+                targetMuscles = "Hamstrings, Inner Thighs, Spine",
+                exerciseType = "TIMED",
+                defaultSets = 2,
+                defaultDurationSeconds = 30,
+                restBetweenSetsSeconds = 15,
+                tips = "Bend your knees slightly if your hamstrings are tight — the head doesn't need to touch the floor. Come up slowly to avoid dizziness."
+            ),
+            Exercise(
+                id = 44,
+                name = "Reclined Hero Pose",
+                category = "back_stretch",
+                description = "Kneel and sit between your heels with your feet beside your hips. Lean back onto your hands, then your forearms, and lie all the way down if comfortable. Hold, then come up using your hands.",
+                targetMuscles = "Quads, Hip Flexors, Abs, Lower Back",
+                exerciseType = "TIMED",
+                defaultSets = 2,
+                defaultDurationSeconds = 30,
+                restBetweenSetsSeconds = 15,
+                tips = "Keep your knees together and stop at your forearms if you feel strain. Skip it if you have knee pain."
             )
         )
     }

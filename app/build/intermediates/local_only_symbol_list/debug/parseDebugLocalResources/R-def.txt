@@ -32,6 +32,17 @@ drawable ex_30_kneeling_raise_thrust
 drawable ex_31_diamond_raise
 drawable ex_32_plank_kegel
 drawable ex_33_sit_butterfly
+drawable ex_34_cat_cow
+drawable ex_35_childs_pose
+drawable ex_36_cobra_stretch
+drawable ex_37_knee_to_chest
+drawable ex_38_supine_spinal_twist
+drawable ex_39_thread_the_needle
+drawable ex_40_camel_pose
+drawable ex_41_plow_pose
+drawable ex_42_shoulder_stand
+drawable ex_43_wide_leg_forward_bend
+drawable ex_44_reclined_hero_pose
 drawable ic_launcher_background
 drawable ic_launcher_foreground
 mipmap ic_launcher

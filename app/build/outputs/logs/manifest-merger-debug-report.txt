@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:2:1-23:12
-INJECTED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:2:1-23:12
-INJECTED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:2:1-23:12
-INJECTED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:2:1-23:12
+ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:2:1-23:12
+INJECTED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:2:1-23:12
+INJECTED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:2:1-23:12
+INJECTED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:2:1-23:12
 MERGED from [io.coil-kt:coil-gif:2.6.0] C:\Users\HP\.gradle\caches\9.3.0\transforms\1ee0441a595cb6146623767ab3f47072\workspace\transformed\jetified-coil-gif-2.6.0\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\HP\.gradle\caches\9.3.0\transforms\f42525e2a8a8ed17045a3926967ee0c2\workspace\transformed\navigation-common-2.7.7\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\HP\.gradle\caches\9.3.0\transforms\41c6a55d6b39e9f43af69476cf13f2b9\workspace\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:17:1-22:12
@@ -70,16 +70,16 @@ MERGED from [androidx.exifinterface:exifinterface:1.3.7] C:\Users\HP\.gradle\cac
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HP\.gradle\caches\9.3.0\transforms\f465cc00700ec5c5c2ae0602685067b5\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\HP\.gradle\caches\9.3.0\transforms\3b67ba79c1340fa8896105da5e1bcb4d\workspace\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
 	package
-		INJECTED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml
 	android:versionName
-		INJECTED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml
 	android:versionCode
-		INJECTED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml
 	xmlns:android
-		ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:2:11-69
+		ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:2:11-69
 application
-ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:4:5-21:19
-INJECTED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:4:5-21:19
+ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:4:5-21:19
+INJECTED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:4:5-21:19
 MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\HP\.gradle\caches\9.3.0\transforms\c1be63e28835cff2de92b43e1f2ee199\workspace\transformed\jetified-ui-tooling-release\AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\HP\.gradle\caches\9.3.0\transforms\c1be63e28835cff2de92b43e1f2ee199\workspace\transformed\jetified-ui-tooling-release\AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HP\.gradle\caches\9.3.0\transforms\b10a873719e9330c26e5c5c1df0ca36e\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
@@ -97,45 +97,45 @@ MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\HP\.grad
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HP\.gradle\caches\9.3.0\transforms\f465cc00700ec5c5c2ae0602685067b5\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HP\.gradle\caches\9.3.0\transforms\f465cc00700ec5c5c2ae0602685067b5\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
 	android:extractNativeLibs
-		INJECTED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.12.0] C:\Users\HP\.gradle\caches\9.3.0\transforms\8e5823e4bc218743c651e24d4f8f7bec\workspace\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:10:9-35
+		ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:10:9-35
 	android:label
-		ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:8:9-41
+		ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:8:9-41
 	android:roundIcon
-		ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:9:9-54
+		ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:9:9-54
 	android:icon
-		ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:7:9-43
+		ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:7:9-43
 	android:allowBackup
-		ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:6:9-35
+		ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:6:9-35
 	android:theme
-		ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:11:9-45
+		ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:11:9-45
 	android:name
-		ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:5:9-35
+		ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:5:9-35
 activity#com.workout.app.MainActivity
-ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:12:9-20:20
+ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:12:9-20:20
 	android:exported
-		ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:14:13-36
+		ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:14:13-36
 	android:theme
-		ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:15:13-49
+		ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:15:13-49
 	android:name
-		ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:13:13-41
+		ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:13:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:16:13-19:29
+ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:16:13-19:29
 action#android.intent.action.MAIN
-ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:17:17-69
+ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:17:17-69
 	android:name
-		ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:17:25-66
+		ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:17:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:18:17-77
+ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:18:17-77
 	android:name
-		ADDED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml:18:27-74
+		ADDED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml:18:27-74
 uses-sdk
-INJECTED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml
-INJECTED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml
 MERGED from [io.coil-kt:coil-gif:2.6.0] C:\Users\HP\.gradle\caches\9.3.0\transforms\1ee0441a595cb6146623767ab3f47072\workspace\transformed\jetified-coil-gif-2.6.0\AndroidManifest.xml:5:5-44
 MERGED from [io.coil-kt:coil-gif:2.6.0] C:\Users\HP\.gradle\caches\9.3.0\transforms\1ee0441a595cb6146623767ab3f47072\workspace\transformed\jetified-coil-gif-2.6.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\HP\.gradle\caches\9.3.0\transforms\f42525e2a8a8ed17045a3926967ee0c2\workspace\transformed\navigation-common-2.7.7\AndroidManifest.xml:20:5-44
@@ -267,9 +267,9 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HP\.gradle\caches\
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\HP\.gradle\caches\9.3.0\transforms\3b67ba79c1340fa8896105da5e1bcb4d\workspace\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\HP\.gradle\caches\9.3.0\transforms\3b67ba79c1340fa8896105da5e1bcb4d\workspace\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
 	android:targetSdkVersion
-		INJECTED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from C:\Users\HP\Desktop\Workout App\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\HP\Desktop\workout\app\src\main\AndroidManifest.xml
 activity#androidx.compose.ui.tooling.PreviewActivity
 ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\HP\.gradle\caches\9.3.0\transforms\c1be63e28835cff2de92b43e1f2ee199\workspace\transformed\jetified-ui-tooling-release\AndroidManifest.xml:23:9-25:39
 	android:exported
